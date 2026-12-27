@@ -1,0 +1,11 @@
+.nuxt
+.output
+dist
+node_modules
+.git
+.DS_Store
+
+# Terraform provider cache & state
+**/.terraform
+*.tfstate
+*.tfstate.* 
