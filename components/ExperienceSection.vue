@@ -85,7 +85,7 @@
     height: 1.1rem;
     border-radius: 50%;
     background: var(--accent-grad);
-    box-shadow: 0 0 0 5px rgba(129, 140, 248, 0.15);
+    box-shadow: 0 0 0 5px rgba(217, 38, 47, 0.15);
   }
 
   .job {

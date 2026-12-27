@@ -171,8 +171,8 @@
     height: 2.8rem;
     flex-shrink: 0;
     border-radius: 0.7rem;
-    background: rgba(129, 140, 248, 0.12);
-    border: 1px solid rgba(129, 140, 248, 0.25);
+    background: rgba(217, 38, 47, 0.12);
+    border: 1px solid rgba(217, 38, 47, 0.25);
     color: var(--accent);
   }
   .contact__detail-icon svg {

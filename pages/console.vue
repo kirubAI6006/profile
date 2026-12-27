@@ -507,7 +507,7 @@
     color: var(--text);
   }
   .link.on {
-    background: rgba(129, 140, 248, 0.13);
+    background: rgba(217, 38, 47, 0.13);
     color: var(--accent);
     border-left-color: var(--accent);
   }

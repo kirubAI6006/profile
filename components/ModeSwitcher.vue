@@ -107,14 +107,14 @@
     cursor: pointer;
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    box-shadow: 0 10px 30px -12px rgba(34, 211, 238, 0.5);
+    box-shadow: 0 10px 30px -12px rgba(250, 204, 21, 0.5);
     transition:
       transform 0.2s ease,
       box-shadow 0.25s ease;
   }
   .trigger:hover {
     transform: translateY(-2px);
-    box-shadow: 0 16px 40px -14px rgba(34, 211, 238, 0.65);
+    box-shadow: 0 16px 40px -14px rgba(250, 204, 21, 0.65);
   }
   .chev {
     font-size: 0.7rem;
@@ -147,7 +147,7 @@
     color: var(--text);
   }
   .item.on {
-    background: rgba(129, 140, 248, 0.13);
+    background: rgba(217, 38, 47, 0.13);
     color: var(--accent);
   }
   .icon {

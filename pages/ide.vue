@@ -96,7 +96,7 @@
     {
       name: 'about.md',
       glyph: 'M',
-      colour: '#22d3ee',
+      colour: '#e63946',
       body: () => [
         `# ${profile.name}`,
         '',
@@ -299,7 +299,7 @@
     color: var(--text);
   }
   .file.on {
-    background: rgba(129, 140, 248, 0.13);
+    background: rgba(217, 38, 47, 0.13);
     color: var(--accent);
   }
   .ext {

@@ -18,33 +18,33 @@
 :root {
   color-scheme: light;
 
-  --bg: #f6f7fb;
+  --bg: #fcfaf7;
   --bg-soft: #ffffff;
 
-  --surface: rgba(16, 18, 40, 0.035);
-  --surface-2: rgba(16, 18, 40, 0.07);
-  --border: rgba(16, 18, 40, 0.11);
-  --border-strong: rgba(16, 18, 40, 0.2);
+  --surface: rgba(17, 17, 17, 0.035);
+  --surface-2: rgba(17, 17, 17, 0.07);
+  --border: rgba(17, 17, 17, 0.12);
+  --border-strong: rgba(17, 17, 17, 0.24);
 
-  --text: #14162b;
-  --text-soft: #454a6b;
-  --text-dim: #6a6f92;
+  --text: #111111;
+  --text-soft: #333333;
+  --text-dim: #5c5c5c;
 
-  --accent: #4f46e5; /* indigo-600 — darkened so it holds contrast on light */
-  --accent-2: #0e7490; /* cyan-700 */
-  --accent-grad: linear-gradient(135deg, #4f46e5 0%, #0e7490 100%);
-  --ring: rgba(79, 70, 229, 0.45);
-  --on-accent: #ffffff; /* text that sits on top of --accent-grad */
+  --accent: #b81d24; /* Kumkumam red — WCAG AA+ contrast on white */
+  --accent-2: #b47b00; /* Deep turmeric gold — readable on light surfaces */
+  --accent-grad: linear-gradient(135deg, #c41e25 0%, #e6a100 100%);
+  --ring: rgba(184, 29, 36, 0.42);
+  --on-accent: #ffffff; /* white text on Kumkumam red gradient */
 
   /* Surfaces that are not simply "the page": nav backdrop, popovers, scrims. */
-  --elevated: rgba(255, 255, 255, 0.82);
-  --overlay: rgba(20, 22, 43, 0.45);
-  --scrollbar: rgba(16, 18, 40, 0.22);
-  --scrollbar-hover: rgba(16, 18, 40, 0.34);
-  --shadow-card: 0 24px 60px -28px rgba(16, 18, 40, 0.28);
-  --shadow-tile: 0 2px 10px -4px rgba(16, 18, 40, 0.18);
-  --glow-1: rgba(79, 70, 229, 0.12);
-  --glow-2: rgba(14, 116, 144, 0.1);
+  --elevated: rgba(255, 255, 255, 0.88);
+  --overlay: rgba(17, 17, 17, 0.52);
+  --scrollbar: rgba(17, 17, 17, 0.22);
+  --scrollbar-hover: rgba(184, 29, 36, 0.45);
+  --shadow-card: 0 24px 60px -28px rgba(17, 17, 17, 0.26);
+  --shadow-tile: 0 2px 10px -4px rgba(17, 17, 17, 0.16);
+  --glow-1: rgba(196, 30, 37, 0.12);
+  --glow-2: rgba(245, 184, 0, 0.14);
 
   --radius: 1.1rem;
   --radius-sm: 0.7rem;
@@ -55,12 +55,12 @@
      Tighter chrome than the marketing surface — 5px radii and hairlines, the
      way real infrastructure tooling looks — plus a semantic state ramp kept
      deliberately separate from the brand accent. */
-  --chrome: #eceef6;
-  --sunken: rgba(16, 18, 40, 0.05);
+  --chrome: #f3efe8;
+  --sunken: rgba(17, 17, 17, 0.045);
   --radius-chrome: 5px;
   --ok: #047857;
   --warn: #b45309;
-  --err: #b91c1c;
+  --err: #b81d24;
 
   --mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
 }
@@ -71,37 +71,37 @@
   :root:not([data-theme='light']) {
     color-scheme: dark;
 
-    --bg: #0a0b12;
-    --bg-soft: #11131d;
+    --bg: #0d0c0c;
+    --bg-soft: #161414;
 
-    --surface: rgba(255, 255, 255, 0.04);
-    --surface-2: rgba(255, 255, 255, 0.06);
-    --border: rgba(255, 255, 255, 0.08);
-    --border-strong: rgba(255, 255, 255, 0.16);
+    --surface: rgba(255, 255, 255, 0.045);
+    --surface-2: rgba(255, 255, 255, 0.08);
+    --border: rgba(255, 255, 255, 0.1);
+    --border-strong: rgba(255, 255, 255, 0.2);
 
-    --text: #e9eaf3;
-    --text-soft: #a8aece;
-    --text-dim: #717798;
+    --text: #ffffff;
+    --text-soft: #e2ddd5;
+    --text-dim: #a39b92;
 
-    --accent: #818cf8;
-    --accent-2: #22d3ee;
-    --accent-grad: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%);
-    --ring: rgba(129, 140, 248, 0.55);
-    --on-accent: #0a0b12;
+    --accent: #e63946; /* Luminous Kumkumam red on black */
+    --accent-2: #facc15; /* Vibrant turmeric yellow on black */
+    --accent-grad: linear-gradient(135deg, #d9262f 0%, #facc15 100%);
+    --ring: rgba(230, 57, 70, 0.5);
+    --on-accent: #111111;
 
-    --elevated: rgba(10, 11, 18, 0.78);
-    --overlay: rgba(5, 6, 12, 0.86);
-    --scrollbar: rgba(255, 255, 255, 0.12);
-    --scrollbar-hover: rgba(255, 255, 255, 0.2);
-    --shadow-card: 0 24px 60px -28px rgba(0, 0, 0, 0.8);
-    --shadow-tile: 0 2px 10px -4px rgba(0, 0, 0, 0.5);
-    --glow-1: rgba(129, 140, 248, 0.14);
-    --glow-2: rgba(34, 211, 238, 0.1);
+    --elevated: rgba(13, 12, 12, 0.84);
+    --overlay: rgba(8, 7, 7, 0.88);
+    --scrollbar: rgba(255, 255, 255, 0.14);
+    --scrollbar-hover: rgba(250, 204, 21, 0.35);
+    --shadow-card: 0 24px 60px -28px rgba(0, 0, 0, 0.85);
+    --shadow-tile: 0 2px 10px -4px rgba(0, 0, 0, 0.55);
+    --glow-1: rgba(217, 38, 47, 0.16);
+    --glow-2: rgba(250, 204, 21, 0.11);
 
-    --chrome: #0d0f18;
-    --sunken: rgba(0, 0, 0, 0.22);
+    --chrome: #121010;
+    --sunken: rgba(0, 0, 0, 0.3);
     --ok: #34d399;
-    --warn: #fbbf24;
+    --warn: #facc15;
     --err: #f87171;
   }
 }
@@ -110,37 +110,37 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  --bg: #0a0b12;
-  --bg-soft: #11131d;
+  --bg: #0d0c0c;
+  --bg-soft: #161414;
 
-  --surface: rgba(255, 255, 255, 0.04);
-  --surface-2: rgba(255, 255, 255, 0.06);
-  --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-2: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
 
-  --text: #e9eaf3;
-  --text-soft: #a8aece;
-  --text-dim: #717798;
+  --text: #ffffff;
+  --text-soft: #e2ddd5;
+  --text-dim: #a39b92;
 
-  --accent: #818cf8;
-  --accent-2: #22d3ee;
-  --accent-grad: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%);
-  --ring: rgba(129, 140, 248, 0.55);
-  --on-accent: #0a0b12;
+  --accent: #e63946;
+  --accent-2: #facc15;
+  --accent-grad: linear-gradient(135deg, #d9262f 0%, #facc15 100%);
+  --ring: rgba(230, 57, 70, 0.5);
+  --on-accent: #111111;
 
-  --elevated: rgba(10, 11, 18, 0.78);
-  --overlay: rgba(5, 6, 12, 0.86);
-  --scrollbar: rgba(255, 255, 255, 0.12);
-  --scrollbar-hover: rgba(255, 255, 255, 0.2);
-  --shadow-card: 0 24px 60px -28px rgba(0, 0, 0, 0.8);
-  --shadow-tile: 0 2px 10px -4px rgba(0, 0, 0, 0.5);
-  --glow-1: rgba(129, 140, 248, 0.14);
-  --glow-2: rgba(34, 211, 238, 0.1);
+  --elevated: rgba(13, 12, 12, 0.84);
+  --overlay: rgba(8, 7, 7, 0.88);
+  --scrollbar: rgba(255, 255, 255, 0.14);
+  --scrollbar-hover: rgba(250, 204, 21, 0.35);
+  --shadow-card: 0 24px 60px -28px rgba(0, 0, 0, 0.85);
+  --shadow-tile: 0 2px 10px -4px rgba(0, 0, 0, 0.55);
+  --glow-1: rgba(217, 38, 47, 0.16);
+  --glow-2: rgba(250, 204, 21, 0.11);
 
-  --chrome: #0d0f18;
-  --sunken: rgba(0, 0, 0, 0.22);
+  --chrome: #121010;
+  --sunken: rgba(0, 0, 0, 0.3);
   --ok: #34d399;
-  --warn: #fbbf24;
+  --warn: #facc15;
   --err: #f87171;
 }
 
@@ -301,11 +301,11 @@ body {
 .btn-primary {
   background: var(--accent-grad);
   color: var(--on-accent);
-  box-shadow: 0 10px 30px -10px rgba(129, 140, 248, 0.6);
+  box-shadow: 0 10px 30px -10px rgba(217, 38, 47, 0.55);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 40px -12px rgba(34, 211, 238, 0.55);
+  box-shadow: 0 16px 40px -12px rgba(250, 204, 21, 0.45);
 }
 
 .btn-ghost {

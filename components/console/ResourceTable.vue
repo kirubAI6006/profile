@@ -99,7 +99,7 @@
     background: var(--surface-2);
   }
   .row.selected td {
-    background: rgba(129, 140, 248, 0.1);
+    background: rgba(217, 38, 47, 0.1);
   }
   .row.selected td.name {
     color: var(--accent);

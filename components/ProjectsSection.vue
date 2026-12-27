@@ -167,10 +167,10 @@
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--accent-2);
-    background: rgba(34, 211, 238, 0.1);
+    background: rgba(250, 204, 21, 0.1);
     padding: 0.25rem 0.6rem;
     border-radius: 999px;
-    border: 1px solid rgba(34, 211, 238, 0.2);
+    border: 1px solid rgba(250, 204, 21, 0.2);
   }
 
   .highlight-card__title {
@@ -218,7 +218,7 @@
     color: var(--on-accent);
     background: var(--accent-grad);
     border-color: transparent;
-    box-shadow: 0 4px 20px -4px rgba(129, 140, 248, 0.5);
+    box-shadow: 0 4px 20px -4px rgba(217, 38, 47, 0.5);
   }
 
   /* Projects Grid */
@@ -257,8 +257,8 @@
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 0.7rem;
-    background: rgba(129, 140, 248, 0.12);
-    border: 1px solid rgba(129, 140, 248, 0.25);
+    background: rgba(217, 38, 47, 0.12);
+    border: 1px solid rgba(217, 38, 47, 0.25);
     color: var(--accent);
     flex-shrink: 0;
   }
@@ -311,14 +311,14 @@
   /* Live demo link — tinted so it reads as the primary call to action. */
   .project-card__link--demo {
     color: var(--accent-2);
-    border-color: rgba(34, 211, 238, 0.3);
-    background: rgba(34, 211, 238, 0.1);
+    border-color: rgba(250, 204, 21, 0.3);
+    background: rgba(250, 204, 21, 0.1);
   }
 
   .project-card__link--demo:hover {
     color: var(--text);
     border-color: var(--accent-2);
-    background: rgba(34, 211, 238, 0.22);
+    background: rgba(250, 204, 21, 0.22);
   }
 
   .project-card__desc {

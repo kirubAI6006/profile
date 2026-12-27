@@ -131,8 +131,8 @@
     width: 3rem;
     height: 3rem;
     border-radius: 0.8rem;
-    background: rgba(129, 140, 248, 0.12);
-    border: 1px solid rgba(129, 140, 248, 0.25);
+    background: rgba(217, 38, 47, 0.12);
+    border: 1px solid rgba(217, 38, 47, 0.25);
     color: var(--accent);
     margin-bottom: 1.25rem;
   }

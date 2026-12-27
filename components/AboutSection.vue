@@ -96,14 +96,14 @@
     right: -4rem;
     width: 26rem;
     height: 26rem;
-    background: rgba(129, 140, 248, 0.4);
+    background: rgba(217, 38, 47, 0.4);
   }
   .hero__orb-2 {
     bottom: -8rem;
     left: -6rem;
     width: 24rem;
     height: 24rem;
-    background: rgba(34, 211, 238, 0.32);
+    background: rgba(250, 204, 21, 0.32);
     animation-delay: 5s;
   }
 
@@ -178,7 +178,7 @@
     padding: 6px;
     border-radius: 50%;
     background: var(--accent-grad);
-    box-shadow: 0 30px 70px -30px rgba(129, 140, 248, 0.7);
+    box-shadow: 0 30px 70px -30px rgba(217, 38, 47, 0.7);
   }
   .hero__photo {
     width: clamp(15rem, 38vw, 20rem);
